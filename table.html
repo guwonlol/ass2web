@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Student Grades</title>
+  <link rel="stylesheet" href="table.css">
+</head>
+<body>
+
+
+  <h1 id="page-title">Student Grades</h1>
+
+
+  <table>
+    <thead>
+      <tr>
+        <th>Name</th>
+        <th>Subject</th>
+        <th>Grade</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td rowspan="2">Alice</td>
+        <td>Math</td>
+        <td>A</td>
+      </tr>
+      <tr>
+        <td>English</td>
+        <td>B+</td>
+      </tr>
+      <tr>
+        <td  class="highlight-row">Bob</td>
+        <td>Science</td>
+        <td>A</td>
+      </tr>
+      <tr>
+        <td>Charlie</td>
+        <td>History</td>
+        <td>C</td>
+      </tr>
+    </tbody>
+  </table>
+
+
+  <form id="feedback-form">
+  <h2>Feedback Form</h2>
+
+  <label>Name: <input type="text" name="name"></label><br><br>
+
+  <label>Email: <input type="email" name="email"></label><br><br>
+
+  <label>Role:
+    <select name="role">
+      <option>Student</option>
+      <option>Teacher</option>
+      <option>Other</option>
+    </select>
+  </label><br><br>
+
+  <p>Are you satisfied with your grade?</p>
+  <label>Yes<input type="radio" name="like" value="yes"></label>
+  <label>No<input type="radio" name="like" value="no"></label><br><br>
+
+  <label>If you chose "no", why?
+    <textarea name="comments" rows="4" cols="30"></textarea>
+  </label><br><br>
+
+  <button type="submit">Submit</button>
+</form>
+
+
+</body>
+</html>
